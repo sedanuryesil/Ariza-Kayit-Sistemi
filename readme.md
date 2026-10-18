@@ -7,6 +7,8 @@ Bu proje, bilgi işlem biriminin arıza bildirimi ve takip süreçlerini dijital
 ## 🛠️ Özellikler
 
 * **QR Kod Entegrasyonu:** Firma içerisinde cihazlar veya belirli koridorların üzerine yerleştirilen QR kodlar, yerel Wi-Fi ağı üzerinden doğrudan arıza raporu ekranına yönlendirilir.
+
+
  **Kullanıcı Paneli**
 * **Arıza Bildirimi:** Personel bilgileri, departman, arızalı cihaz, parlaklık durumu (Normal/Acil) ve arıza detayı girilerek kayıt oluşturulur.
 * **Durum Takibi:** Kullanıcılar, bildirdikleri arızaların beklemede veya çözüldüğünü canlı güncellemeler sayesinde sayfa yenilemeden takip edebilirler.
