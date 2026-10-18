@@ -4,17 +4,17 @@
 
 # Arıza Kayıt Sistemi
 
-Bu proje, Vetaş Plastik fabrikasındaki bilgi işlem biriminin arıza bildirimi ve takip süreçlerini dijitalleştirmek amacıyla geliştirilmiş bir dağıtımdır.
+Bu proje, bilgi işlem biriminin arıza bildirimi ve takip süreçlerini dijitalleştirmek amacıyla geliştirilmiş bir dağıtımdır.
 
 ## 🛠️ Özellikler
 
 * **QR Kod Entegrasyonu:** Firma içerisinde cihazlar veya belirli koridorların üzerine yerleştirilen QR kodlar, yerel Wi-Fi ağı üzerinden doğrudan arıza raporu ekranına yönlendirilir.
-* **Kullanıcı Paneli:**
+* **Kullanıcı Paneli**
 * **Arıza Bildirimi:** Personel bilgileri, departman, arızalı cihaz, parlaklık durumu (Normal/Acil) ve arıza detayı girilerek kayıt oluşturulur.
 * **Durum Takibi:** Kullanıcılar, bildirdikleri arızaların beklemede veya çözüldüğünü canlı güncellemeler sayesinde sayfa yenilemeden takip edebilirler.
 
 
-* **Yönetim Paneli:**
+* **Yönetim Paneli**
 * **Öncelikli Arıza Kuyruğu:** Acil olarak işaretlenen arızalar, BT ekibinin gözünden kaçmaması için listenin en üstüne taşınır.
 * **Çözümleme ve Arşivleme:** BT personeli arızayı çözerken çözüm notu sunabilir. Tamamlanan kayıtlar, geçmişteki benzer bilgilerin hızlı çözülebilmesi için arşive aktarılır (Arıza Arşivlemesi).
 * **İstatistiksel Grafik ve Dashboard Paneli:** En sık arıza yapan durumların görsel analizi ve enlere göre görselleştirme sağlayan grafiksel dashboard paneli sunulur.
