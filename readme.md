@@ -1,6 +1,4 @@
-İşte orijinal README yapınızı ve dilinizi birebir koruyarak, yalnızca istediğiniz 3 detay ile tasarım simgelerini eklediğim güncel metin:
 
----
 
 # Arıza Kayıt Sistemi
 
